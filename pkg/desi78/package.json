@@ -66,8 +66,8 @@
 	},
 	"dependencies": {
 		"geometrix": "^1.0.43",
-		"sheetfold": "^1.0.18",
-		"triangule": "^1.0.25"
+		"sheetfold": "^1.0.19",
+		"triangule": "^1.0.26"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -76,11 +76,11 @@
 		"eslint-config-prettier": "^10.1.9",
 		"jsr": "^0.14.3",
 		"npm-run-all2": "^9.1.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"rimraf": "^6.1.4",
-		"rolldown": "^1.3.4",
+		"rolldown": "^1.4.0",
 		"svgo": "^4.1.0",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.8",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.74.0",
 		"vitest": "^5.1.2"
